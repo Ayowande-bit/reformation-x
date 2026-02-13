@@ -1,0 +1,8 @@
+/* Tailwind is loaded via CDN in index.html; keep app-specific globals here */
+html,body,#root{height:100%;}
+body{
+	margin:0;
+	font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+
